@@ -135,7 +135,7 @@ export function ServiceAccordion() {
             Nuestros Servicios
           </h2>
           <p className="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto">
-            Descubre la transformación que tu cuerpo necesita
+            Descubre la transformación que tu cuerpo necesita con nuestra masajista Carolina Arias
           </p>
         </div>
 
