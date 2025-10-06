@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Santuario de Bienestar y Transformación</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración para usar la fuente Inter y colores personalizados -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Fondo sutil degradado para lujo */
+            background: linear-gradient(135deg, #f0f4f8 0%, #e0e7ff 100%); 
+        }
+        /* Clase para la animación suave del acordeón */
+        .accordion-content {
+            transition: max-height 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8 min-h-screen">
+
+    <!-- Contenedor principal con estilo premium -->
+    <div class="max-w-4xl mx-auto bg-white shadow-[0_20px_50px_rgba(0,0,0,0.2)] rounded-2xl p-6 sm:p-12 border-t-8 border-indigo-500">
+
+        <!-- Encabezado de Propaganda Impactante -->
+        <header class="text-center mb-12">
+            <div class="flex flex-col items-center justify-center mb-4">
+                <span class="text-5xl sm:text-6xl mb-3 animate-pulse">✨</span>
+                <h1 class="text-4xl sm:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-pink-500 tracking-tight">
+                    ¡RECUPERA TU VITALIDAD AHORA!
+                </h1>
+            </div>
+            <p class="text-xl sm:text-2xl text-gray-700 mt-3 font-semibold italic">
+                Tu cuerpo merece lo mejor. <strong class="text-indigo-600">¡Alivio inmediato y Transformación Garantizada!</strong>
+            </p>
+        </header>
+
+        <!-- Contenedor del Acordeón de Servicios con tarjetas destacadas -->
+        <div id="services-accordion" class="space-y-6">
+            
+            <!-- Categoría: MASAJES TERAPÉUTICOS - Enfoque en Alivio -->
+            <h2 class="text-3xl font-bold text-gray-800 pt-4 pb-3 border-b-4 border-indigo-400 flex items-center">
+                <span class="mr-3 text-2xl">💆‍♀️</span> ALIVIO TOTAL: Masajes Terapéuticos
+            </h2>
+            <div class="space-y-3">
+                <!-- Masajes Descontracturantes -->
+                <div class="accordion-item shadow-lg hover:shadow-xl transition duration-300 rounded-xl">
+                    <button class="accordion-header w-full flex justify-between items-center p-5 bg-indigo-50 hover:bg-indigo-100 rounded-xl transition duration-300">
+                        <span class="text-xl font-bold text-indigo-800">Masajes Descontracturantes <span class="text-sm font-normal">(¡El más solicitado!)</span></span>
+                        <svg class="w-6 h-6 text-indigo-600 transform transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden">
+                        <p class="p-5 text-gray-700 bg-indigo-100/50 border-l-4 border-indigo-500 rounded-b-xl"> Diferentes técnicas personalizadas para aliviar tensiones musculares y contracturas.</p>
+                    </div>
+                </div>
+                <!-- Masajes para Migrañas -->
+                <div class="accordion-item shadow-lg hover:shadow-xl transition duration-300 rounded-xl">
+                    <button class="accordion-header w-full flex justify-between items-center p-5 bg-indigo-50 hover:bg-indigo-100 rounded-xl transition duration-300">
+                        <span class="text-xl font-bold text-indigo-800">Masajes para Migrañas <span class="text-red-500 text-sm font-normal">(¡Dile adiós al dolor!)</span></span>
+                        <svg class="w-6 h-6 text-indigo-600 transform transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden">
+                        <p class="p-5 text-gray-700 bg-indigo-100/50 border-l-4 border-indigo-500 rounded-b-xl">Tratamiento especializado para reducir y prevenir dolores de cabeza</p>
+                    </div>
+                </div>
+                <!-- Shiatsu & Biomagnetismo (Combinados en un solo bloque promocional) -->
+                <div class="p-5 bg-indigo-50 rounded-xl border-2 border-dashed border-indigo-300">
+                    <h3 class="font-bold text-lg text-indigo-700">Técnicas de Equilibrio Oriental y Natural</h3>
+                    <p class="text-gray-600 text-sm mt-1">**Shiatsu:** Digitopresión japonesa para equilibrar la energía del cuerpo. | **Biomagnetismo:** Restaura el balance del pH corporal para una salud integral.</p>
+                </div>
+            </div>
+
+            ---
+
+            <!-- Categoría: MASAJES ESPECIALIZADOS - Enfoque en Cuidado Maternal -->
+            <h2 class="text-3xl font-bold text-gray-800 pt-6 pb-3 border-b-4 border-pink-400 flex items-center">
+                <span class="mr-3 text-2xl">🤰</span> CUIDADO PREMIUM: Masajes Especializados
+            </h2>
+            <div class="space-y-3">
+                <!-- Masaje para Embarazadas -->
+                <div class="accordion-item shadow-lg hover:shadow-xl transition duration-300 rounded-xl">
+                    <button class="accordion-header w-full flex justify-between items-center p-5 bg-pink-50 hover:bg-pink-100 rounded-xl transition duration-300">
+                        <span class="text-xl font-bold text-pink-800">Masaje para Embarazadas</span>
+                        <svg class="w-6 h-6 text-pink-600 transform transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden">
+                        <p class="p-5 text-gray-700 bg-pink-100/50 border-l-4 border-pink-500 rounded-b-xl">Cuidado especial durante la gestación para **aliviar el peso, la hinchazón y promover la relajación profunda**.</p>
+                    </div>
+                </div>
+                <!-- Masaje Post-Parto -->
+                <div class="accordion-item shadow-lg hover:shadow-xl transition duration-300 rounded-xl">
+                    <button class="accordion-header w-full flex justify-between items-center p-5 bg-pink-50 hover:bg-pink-100 rounded-xl transition duration-300">
+                        <span class="text-xl font-bold text-pink-800">Masaje Post-Parto <span class="text-sm font-normal">(Recuperación esencial)</span></span>
+                        <svg class="w-6 h-6 text-pink-600 transform transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden">
+                        <p class="p-5 text-gray-700 bg-pink-100/50 border-l-4 border-pink-500 rounded-b-xl">Ayuda a la **recuperación física y emocional** después del nacimiento de tu bebé.</p>
+                    </div>
+                </div>
+            </div>
+
+            ---
+            
+            <!-- Categoría: TRATAMIENTOS REDUCTORES - Enfoque en Belleza y Figura -->
+            <h2 class="text-3xl font-bold text-gray-800 pt-6 pb-3 border-b-4 border-yellow-400 flex items-center">
+                <span class="mr-3 text-2xl">🔥</span> FIGURA PERFECTA: Tratamientos Reductores
+            </h2>
+            <div class="space-y-3">
+                <!-- Ultracavitador + Electroestimulación (Combinados para mayor impacto) -->
+                <div class="accordion-item shadow-lg hover:shadow-xl transition duration-300 rounded-xl">
+                    <button class="accordion-header w-full flex justify-between items-center p-5 bg-yellow-50 hover:bg-yellow-100 rounded-xl transition duration-300">
+                        <span class="text-xl font-bold text-yellow-800">Ultracavitador y Electroestimulación <span class="text-sm font-normal">(¡Doble acción!)</span></span>
+                        <svg class="w-6 h-6 text-yellow-600 transform transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden">
+                        <p class="p-5 text-gray-700 bg-yellow-100/50 border-l-4 border-yellow-500 rounded-b-xl">**Ultracavitador:** Tecnología avanzada para reducción de medidas y eliminación de grasa localizada. | **Electroestimulación:** Tonificación muscular intensa sin esfuerzo. **¡Resultados visibles!**</p>
+                    </div>
+                </div>
+                <!-- Faja Reductora con Calor y Vibración -->
+                <div class="accordion-item shadow-lg hover:shadow-xl transition duration-300 rounded-xl">
+                    <button class="accordion-header w-full flex justify-between items-center p-5 bg-yellow-50 hover:bg-yellow-100 rounded-xl transition duration-300">
+                        <span class="text-xl font-bold text-yellow-800">Faja Reductora con Calor y Vibración</span>
+                        <svg class="w-6 h-6 text-yellow-600 transform transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden">
+                        <p class="p-5 text-gray-700 bg-yellow-100/50 border-l-4 border-yellow-500 rounded-b-xl">Tratamiento complementario que **potencia la quema de grasas** y reafirma la piel.</p>
+                    </div>
+                </div>
+            </div>
+
+            ---
+
+            <!-- Categoría: TRATAMIENTOS CIRCULATORIOS - Enfoque en Ligereza y Salud -->
+            <h2 class="text-3xl font-bold text-gray-800 pt-6 pb-3 border-b-4 border-cyan-400 flex items-center">
+                <span class="mr-3 text-2xl">🌊</span> LIGEREZA Y DRENAJE: Tratamientos Circulatorios
+            </h2>
+            <div class="space-y-3">
+                <!-- Drenaje Linfático -->
+                <div class="accordion-item shadow-lg hover:shadow-xl transition duration-300 rounded-xl">
+                    <button class="accordion-header w-full flex justify-between items-center p-5 bg-cyan-50 hover:bg-cyan-100 rounded-xl transition duration-300">
+                        <span class="text-xl font-bold text-cyan-800">Drenaje Linfático <span class="text-sm font-normal">(Detox total)</span></span>
+                        <svg class="w-6 h-6 text-cyan-600 transform transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden">
+                        <p class="p-5 text-gray-700 bg-cyan-100/50 border-l-4 border-cyan-500 rounded-b-xl">El tratamiento estrella para **eliminar toxinas, reducir la celulitis** y deshinchazón.</p>
+                    </div>
+                </div>
+                <!-- Vendas Frías -->
+                <div class="accordion-item shadow-lg hover:shadow-xl transition duration-300 rounded-xl">
+                    <button class="accordion-header w-full flex justify-between items-center p-5 bg-cyan-50 hover:bg-cyan-100 rounded-xl transition duration-300">
+                        <span class="text-xl font-bold text-cyan-800">Vendas Frías <span class="text-sm font-normal">(Pies y piernas descansadas)</span></span>
+                        <svg class="w-6 h-6 text-cyan-600 transform transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden">
+                        <p class="p-5 text-gray-700 bg-cyan-100/50 border-l-4 border-cyan-500 rounded-b-xl">Siente una **ligereza inmediata**. Ideal para:
+                            <ul class="list-disc ml-6 mt-2 space-y-1 font-medium">
+                                <li>Piernas y pies cansados</li>
+                                <li>Eliminación de Edemas e Hinchazón</li>
+                                <li>Sensación de pesadez crónica</li>
+                            </ul>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Llamado a la Acción (CTA) Final - Más visible y persuasivo -->
+        <footer class="mt-12 pt-8 border-t-2 border-gray-200 text-center">
+            <p class="text-2xl font-bold text-gray-700 mb-4">¿Lista para empezar tu transformación?</p>
+            <button class="w-full sm:w-auto px-10 py-4 bg-indigo-600 text-white font-extrabold text-lg rounded-full 
+                           hover:bg-indigo-700 transition duration-300 
+                           shadow-2xl shadow-indigo-400/70 transform hover:scale-105">
+                ¡AGENDA TU CITA HOY!
+            </button>
+        </footer>
+
+    </div>
+
+    <!-- Script de JavaScript para la funcionalidad de Acordeón (Sin cambios) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const headers = document.querySelectorAll('.accordion-header');
+
+            headers.forEach(header => {
+                header.addEventListener('click', () => {
+                    const item = header.parentElement;
+                    const content = header.nextElementSibling;
+                    const icon = header.querySelector('svg');
+
+                    // Cierra todos los demás acordeones
+                    document.querySelectorAll('.accordion-item').forEach(otherItem => {
+                        if (otherItem !== item) {
+                            const otherContent = otherItem.querySelector('.accordion-content');
+                            const otherIcon = otherItem.querySelector('svg');
+                            
+                            otherContent.style.maxHeight = null;
+                            otherItem.classList.remove('active');
+                            otherIcon.classList.remove('rotate-180');
+                        }
+                    });
+
+                    // Alternar el acordeón actual
+                    item.classList.toggle('active');
+
+                    if (item.classList.contains('active')) {
+                        // Abre el contenido: usa scrollHeight para la altura completa
+                        content.style.maxHeight = content.scrollHeight + "px";
+                        icon.classList.add('rotate-180');
+                    } else {
+                        // Cierra el contenido
+                        content.style.maxHeight = null;
+                        icon.classList.remove('rotate-180');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
